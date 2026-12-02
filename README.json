@@ -20,7 +20,7 @@
                 "id": 764533935,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-25T15:58:08Z",
+                "last_commit": "2026-12-02T13:15:55Z",
                 "open_issues": 0,
                 "owner": "PRBonn",
                 "repo": "MapClosures",
@@ -399,7 +399,7 @@
                 "open_issues": 0,
                 "owner": "csiro-robotics",
                 "repo": "Uncertainty-LPR",
-                "stars": 66,
+                "stars": 67,
                 "topics": [
                   "deeplearning",
                   "embodied-ai",
@@ -1226,7 +1226,7 @@
                 "open_issues": 13,
                 "owner": "robot-pesg",
                 "repo": "BotanicGarden",
-                "stars": 318,
+                "stars": 319,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:08:57.226Z"
@@ -1620,7 +1620,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:10:32.499Z",
+    "last_updated": "2026-12-02T13:16:38.937Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Place Recognition methods, datasets, and various algorithms for LiDAR",
